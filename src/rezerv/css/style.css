@@ -1,0 +1,397 @@
+body {
+  padding-top: 80px;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 150%;
+  font-style: normal;
+  color: #707070;
+}
+.overlay {
+  display: none;
+  position: fixed;
+  z-index: 90;
+  top: 72px;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background-color: #000;
+  opacity: 0.5;
+}
+.dfaicjcsb {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.lang {
+  position: relative;
+  width: 74px;
+}
+.lang p {
+  margin: 0 4px 0 8px;
+  color: #323232;
+  font-size: inherit;
+}
+.lang_select {
+  position: absolute;
+  bottom: -40px;
+  width: 100%;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 1px 7px 0 rgba(0, 0, 0, 0.09);
+}
+.lang_select a {
+  display: flex;
+  font-size: 14px;
+}
+
+.lang_show {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 5px 0 5px 8px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.lang_select a {
+  text-decoration: none;
+}
+h1 {
+  color: #323232;
+  font-family: Inter;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 115%; /* 41.4px */
+}
+.header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #fff;
+  z-index: 100;
+}
+.header header {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 150px;
+}
+header > div {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.header header,
+.container_dell_account,
+footer {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+.market_mobile_account_dell,
+.footer_link,
+.burger {
+  display: none;
+  color: #323232;
+}
+
+.market_desktop_account_dell {
+  display: flex;
+  gap: 12px;
+}
+.market_desktop_account_dell a {
+  background-color: #323232;
+  padding: 9px;
+  border-radius: 7px;
+  text-decoration: none;
+}
+.market_desktop_account_dell a:hover {
+  background-color: #000000;
+}
+
+.container_dell_account {
+  gap: 24px;
+}
+ol {
+  padding-left: 20px;
+  padding-top: 8px;
+}
+.container_dell_account,
+footer {
+  padding: 50px 150px;
+}
+
+.text_dell_account {
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.text_dell_account a {
+  font-weight: 600;
+  color: #323232;
+  text-wrap: nowrap;
+  text-decoration: none;
+}
+.contact_dell_account {
+  display: flex;
+  gap: 8px;
+}
+.contact_dell_account img {
+  width: 20px;
+}
+.container_dell_account p {
+  font-size: 15px;
+}
+.img_dell_account {
+  max-width: 367px;
+  width: 100%;
+  flex-shrink: 0;
+}
+footer {
+  gap: 24px;
+  font-size: 14px;
+  color: #707070;
+}
+footer a,
+footer p {
+  text-decoration: none;
+  text-wrap: nowrap;
+}
+.market_account_dell a:hover {
+  background-color: black;
+}
+footer a:hover {
+  color: #323232;
+}
+
+footer div {
+  gap: 32px;
+}
+@media screen and (max-width: 1200px) {
+  body {
+    padding-top: 72px;
+  }
+  .header header {
+    height: 72px;
+    padding: 0 50px;
+  }
+  /* .container_dell_account,
+  footer {
+    padding: 50px;
+  } */
+  /* footer{
+        flex-direction: column
+    } */
+}
+
+@media screen and (max-width: 982px) {
+  .dfaicjcsb {
+    flex-direction: column;
+  }
+  .header header {
+    padding: 0 24px;
+  }
+  .container_dell_account,
+  footer {
+    padding: 50px 24px;
+  }
+  .container_dell_account {
+    flex-direction: column-reverse;
+  }
+  footer {
+    gap: 50px;
+    padding-bottom: 24px;
+  }
+  footer div {
+    flex-direction: column;
+    gap: 16px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  .lang_show {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .market_mobile_account_dell {
+    display: block;
+    color: #fff;
+    background-color: #005cff;
+    border-radius: 9px;
+    padding: 8px 16px;
+    text-decoration: none;
+    margin-top: 8px;
+    text-align: center;
+  }
+  .footer_link {
+    display: block;
+  }
+  .footer_link {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+  }
+  .text_dell_account {
+    gap: 16px;
+  }
+
+  .market_desktop_account_dell {
+    display: none;
+  }
+  .overlay {
+    display: none;
+    position: fixed;
+    z-index: 95;
+    top: 72px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #000;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+  }
+
+  .overlay.active {
+    display: block;
+    opacity: 0.5;
+  }
+}
+/* Запобігання блакитному фону при кліку на мобільних пристроях */
+.burger,
+.lang_show,
+.lang_select a,
+.menu a,
+.market_mobile_account_dell,
+button,
+a,
+[onclick] {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+
+/* Для Chrome/Edge/Safari - прибираємо синій фон при активному стані */
+.burger:active,
+.lang_show:active,
+.lang_select a:active,
+.menu a:active {
+  /* background-color: transparent; */
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+/* Прибираємо outline при фокусі (але залишаємо для accessibility) */
+.burger:focus,
+.lang_show:focus,
+.lang_select a:focus {
+  outline: none;
+}
+
+/* Альтернативний варіант для всіх елементів */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Прибираємо стандартний стиль кнопок на iOS */
+button,
+.burger,
+.lang_show {
+  -webkit-appearance: none;
+  appearance: none;
+  background: none;
+  border: none;
+}
+
+/* Для всіх інтерактивних елементів */
+.interactive-element,
+[role="button"],
+.clickable {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Прибираємо фон при довгому натисканні (iOS) */
+a,
+button,
+div,
+span {
+  -webkit-touch-callout: none;
+}
+/* Базові стилі бургер-меню (оновлені) */
+.burger {
+  display: none; /* Ховаємо на десктопі */
+  flex-direction: column;
+  justify-content: space-between;
+  width: 22px;
+  height: 17.5px;
+  cursor: pointer;
+  position: relative;
+}
+
+/* Загальні стилі для всіх span всередині бургера */
+.burger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #323232;
+  border-radius: 2px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-origin: center;
+}
+
+/* --- Анімація в хрестик (коли активний) --- */
+
+/* Верхня паличка — поворот вниз */
+.burger.active span:first-child {
+  transform: translateY(7.75px) rotate(45deg);
+  /* 7.75px = (17.5px - 2px висоти) / 2 */
+}
+
+/* Середня паличка — зникає */
+.burger.active span:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+/* Нижня паличка — поворот вгору */
+.burger.active span:last-child {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* --- Адаптив: показуємо бургер тільки на мобільних --- */
+@media screen and (max-width: 600px) {
+  .burger {
+    display: flex;
+  }
+}
+
+/* ========== СТИЛІ ДЛЯ МОБІЛЬНОГО МЕНЮ ========== */
+@media screen and (max-width: 600px) {
+  .menu {
+    position: fixed;
+    z-index: 99;
+    top: 72px;
+    right: -100%;
+    width: 100%;
+    background-color: #fff;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .menu.active {
+    right: 0;
+  }
+}
