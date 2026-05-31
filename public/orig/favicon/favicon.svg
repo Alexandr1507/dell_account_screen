@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>RealFaviconGenerator</dc:creator><dc:source>https://realfavicongenerator.net</dc:source></rdf:Description></rdf:RDF></metadata><g clip-path="url(#clip0_24323_19987)">
+<path d="M426.667 0H85.3333C38.205 0 0 38.205 0 85.3334V426.667C0 473.795 38.205 512 85.3334 512H426.667C473.795 512 512 473.795 512 426.667V85.3333C512 38.205 473.795 0 426.667 0Z" fill="#005CFF"></path>
+<path d="M287.915 448V341.76C287.892 321.787 279.945 302.639 265.818 288.52C251.691 274.401 232.538 266.465 212.565 266.453H64V245.12H212.565C232.505 245.098 251.626 237.181 265.745 223.101C279.865 209.022 287.836 189.924 287.915 169.984V64H309.248V169.984C309.27 189.924 317.187 209.044 331.267 223.164C345.346 237.284 364.444 245.254 384.384 245.333H469.333V266.667H384.384C364.448 266.678 345.328 274.585 331.207 288.658C317.086 302.731 309.114 321.824 309.035 341.76V448H287.915Z" fill="white"></path>
+</g><defs>
+<clipPath id="clip0_24323_19987">
+<rect width="512" height="512" rx="85.3333" fill="white"></rect>
+</clipPath>
+</defs></svg>
