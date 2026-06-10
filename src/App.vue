@@ -1,5 +1,5 @@
 <script setup></script>
 
 <template>
-  <h1>Проект Пустий, лише firebase deploy --only hosting</h1>
+  <h2>Проект Пустий, лише firebase deploy --only hosting</h2>
 </template>
